@@ -1,0 +1,28 @@
+# --- Web framework ---
+fastapi>=0.111.0
+uvicorn[standard]>=0.30.0
+pydantic>=2.7.0
+
+# --- Database ---
+sqlalchemy>=2.0.30
+psycopg2-binary>=2.9.9   # Postgres driver; SQLite (default) needs no driver
+
+# --- Async tasks / real-time ---
+celery>=5.4.0
+redis>=5.0.0
+
+# --- ML ---
+scikit-learn>=1.5.0
+pandas>=2.2.0
+numpy>=1.26.0
+joblib>=1.4.0
+sentence-transformers>=3.0.0   # optional richer embedding backend for log_clustering.py; TF-IDF fallback needs nothing extra
+
+# --- HTTP ---
+requests>=2.32.0
+
+# --- Dev / testing ---
+pytest>=8.0.0
+pytest-cov>=5.0.0
+black>=24.0.0
+ruff>=0.4.0
